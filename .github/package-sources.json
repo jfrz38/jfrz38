@@ -5,9 +5,9 @@
   "sources": [
     {
       "id": "adaptive-admission-node",
-      "product": "adaptive-admission-controller",
-      "label": "Node.js",
-      "metrics_label": "Admission Node.js",
+      "product": "pid-rate-limiter",
+      "label": "Node",
+      "metrics_label": "PID Node",
       "type": "npm",
       "package": "@jfrz38/adaptive-admission-node"
     },
@@ -135,6 +135,14 @@
       "type": "maven",
       "group": "io.github.jfrz38",
       "artifact": "mockguard"
+    },
+    {
+      "id": "mockguard-scanner",
+      "product": "mockguard",
+      "label": "Maven Central",
+      "type": "maven",
+      "group": "io.github.jfrz38",
+      "artifact": "mockguard-scanner"
     }
   ]
 }
